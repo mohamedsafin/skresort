@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="100%" height="100%">
+  <defs>
+    <linearGradient id="misty-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E1B12" />
+      <stop offset="45%" stop-color="#1A3322" />
+      <stop offset="80%" stop-color="#C5A880" />
+      <stop offset="100%" stop-color="#FAF8F5" />
+    </linearGradient>
+    <linearGradient id="mtn-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A3322" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0E1B12" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Gradient Sky -->
+  <rect width="100%" height="100%" fill="url(#misty-sky)" />
+
+  <!-- Sun Rays (Overlay lines) -->
+  <path d="M500,320 L100,750 L900,750 Z" fill="#C5A880" opacity="0.05" />
+  <path d="M500,320 L300,750 L700,750 Z" fill="#C5A880" opacity="0.08" />
+
+  <!-- Distant Layer of Mountains -->
+  <path d="M-100,550 L350,300 L800,750 Z" fill="#14261A" opacity="0.4" />
+  <path d="M200,650 L650,280 L1100,750 Z" fill="#14261A" opacity="0.3" />
+
+  <!-- Misty Fog Flow (Overlapping Curves) -->
+  <path d="M0,500 C300,450 600,550 1000,480 L1000,750 L0,750 Z" fill="#FAF8F5" opacity="0.15" />
+  <path d="M0,530 C400,580 700,480 1000,560 L1000,750 L0,750 Z" fill="#FAF6EE" opacity="0.2" />
+
+  <!-- Midground Mountains -->
+  <path d="M-50,750 L250,420 Q500,380 750,550 L950,750 Z" fill="url(#mtn-grad)" />
+
+  <!-- Foreground Mountains -->
+  <path d="M150,750 L600,480 Q800,450 1100,650 L1100,750 Z" fill="#0E1B12" />
+
+  <!-- Tree outlines on ridge -->
+  <g fill="#0E1B12">
+    <polygon points="230,440 225,455 235,455" />
+    <polygon points="230,430 220,445 240,445" />
+    <polygon points="250,450 245,465 255,465" />
+    <polygon points="250,440 242,455 258,455" />
+    
+    <polygon points="580,500 575,515 585,515" />
+    <polygon points="580,490 572,505 588,505" />
+    <polygon points="600,510 595,525 605,525" />
+    <polygon points="600,500 592,515 608,515" />
+  </g>
+
+  <!-- Scenic details: Flying birds silhouette -->
+  <path d="M200,180 Q210,170 220,180 Q230,170 240,180 Q230,185 220,180 Q210,185 200,180 Z" fill="#C5A880" opacity="0.5" />
+  <path d="M260,150 Q268,142 276,150 Q284,142 292,150 Q284,154 276,150 Q268,154 260,150 Z" fill="#C5A880" opacity="0.4" />
+</svg>

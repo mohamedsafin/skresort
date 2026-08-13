@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="100%" height="100%">
+  <!-- Definitions for Gradients -->
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E1B12" />
+      <stop offset="70%" stop-color="#1A3322" />
+      <stop offset="100%" stop-color="#2C4A33" />
+    </linearGradient>
+    <linearGradient id="gold-sun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6D2B5" />
+      <stop offset="100%" stop-color="#C5A880" />
+    </linearGradient>
+    <linearGradient id="hill-1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1F3D29" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0E1B12" />
+    </linearGradient>
+    <linearGradient id="hill-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#142B1C" />
+      <stop offset="100%" stop-color="#070D09" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Background -->
+  <rect width="100%" height="100%" fill="url(#sky)" />
+
+  <!-- Gold Rising Sun -->
+  <circle cx="800" cy="450" r="180" fill="url(#gold-sun)" opacity="0.15" />
+  <circle cx="800" cy="450" r="120" fill="url(#gold-sun)" opacity="0.25" />
+  <circle cx="800" cy="450" r="70" fill="url(#gold-sun)" opacity="0.4" />
+
+  <!-- Mountain Peaks (Back Layer) -->
+  <path d="M-100,900 L300,380 L700,900" fill="#14261A" opacity="0.6" />
+  <path d="M500,900 L950,290 L1400,900" fill="#162D1E" opacity="0.5" />
+  <path d="M1000,900 L1400,420 L1800,900" fill="#14261A" opacity="0.6" />
+
+  <!-- Misty Clouds Layer -->
+  <path d="M0,600 Q400,550 800,600 T1600,600 L1600,900 L0,900 Z" fill="#FDFBF7" opacity="0.08" />
+
+  <!-- Midground Hills (Layer 1) -->
+  <path d="M-200,900 L200,520 Q500,480 800,600 L1200,900 Z" fill="url(#hill-1)" />
+  <path d="M600,900 L1050,550 Q1300,500 1800,750 L1800,900 Z" fill="url(#hill-1)" opacity="0.9" />
+
+  <!-- Foreground Slopes (Layer 2) -->
+  <path d="M-50,900 Q300,680 700,690 T1650,900 Z" fill="url(#hill-2)" />
+
+  <!-- Pine Tree Silhouettes on Foreground -->
+  <g fill="#050A06" opacity="0.85">
+    <!-- Tree 1 -->
+    <polygon points="250,700 240,730 260,730" />
+    <polygon points="250,680 235,710 265,710" />
+    <polygon points="250,660 230,690 270,690" />
+    <rect x="247" y="730" width="6" height="25" />
+    
+    <!-- Tree 2 -->
+    <polygon points="290,720 282,745 298,745" />
+    <polygon points="290,700 277,725 303,725" />
+    <polygon points="290,680 272,710 308,710" />
+    <rect x="287" y="745" width="6" height="20" />
+
+    <!-- Tree 3 -->
+    <polygon points="1200,730 1190,760 1210,760" />
+    <polygon points="1200,710 1185,740 1215,740" />
+    <polygon points="1200,690 1180,720 1220,720" />
+    <rect x="1197" y="760" width="6" height="20" />
+  </g>
+
+  <!-- Stylized Sunrays / Lines -->
+  <line x1="800" y1="450" x2="300" y2="200" stroke="#C5A880" stroke-opacity="0.1" stroke-width="2" />
+  <line x1="800" y1="450" x2="1300" y2="200" stroke="#C5A880" stroke-opacity="0.1" stroke-width="2" />
+  <line x1="800" y1="450" x2="800" y2="100" stroke="#C5A880" stroke-opacity="0.15" stroke-width="3" />
+  
+  <!-- Subtle Grid overlay for luxury texture -->
+  <rect width="100%" height="100%" fill="none" stroke="#C5A880" stroke-opacity="0.03" stroke-width="1" />
+</svg>

@@ -1,0 +1,12 @@
+Place your resort photographs in this folder (public/images/).
+
+Ensure the filenames match the configurations in `src/config/images.js`:
+- hero.png
+- resort-exterior.png
+- room-1.png
+- room-2.png
+- feature-1.png
+- feature-2.png
+- feature-3.png
+- feature-4.png
+- scenic.png
